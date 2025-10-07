@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Agents Roadmap</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        header p {
+            font-size: 3em;
+        }
+        nav {
+            background: linear-gradient(to right, #667eea 0%, #764ba2 100%);
+            padding: 15px 20px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            gap: 10px 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border-radius: 10px 10px 0 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            margin-bottom: 0;
+        }
+        nav a {
+            color: rgba(255,255,255,0.9);
+            text-decoration: none;
+            padding: 10px 16px;
+            border-radius: 25px;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            font-weight: 500;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+        }
+        nav a:hover {
+            color: #ffffff;
+            background: rgba(255,255,255,0.2);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 0 0 8px 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #007bff;
+        }
+        p, ul, ol, code {
+            margin-bottom: 15px;
+        }
+        code {
+            background-color: #f0f0f0;
+            padding: 2px 4px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+        }
+        .code-block {
+            background-color: #f0f0f0;
+            padding: 15px;
+            border-left: 4px solid #007bff;
+            margin: 15px 0;
+            overflow-x: auto;
+        }
+        section {
+            margin-bottom: 40px;
+        }
+        .ladder {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .ladder-step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            padding: 10px 15px;
+            border-left: 4px solid #007bff;
+            background-color: #f8f9fa;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+        }
+        .ladder-step:hover {
+            background-color: #e3f2fd;
+            transform: translateX(5px);
+        }
+        .ladder-number {
+            width: 30px;
+            height: 30px;
+            background-color: #007bff;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+        .ladder-content {
+            flex: 1;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+        .ladder-content:hover {
+            color: #007bff;
+        }
+        .ladder-line {
+            position: relative;
+            display: block;
+            height: 20px;
+            width: 4px;
+            background-color: #007bff;
+            margin-left: 45px;
+            margin-bottom: -5px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>AI Agents Roadmap</h1>
+        <p>Your comprehensive guide to building AI agents and understanding agentic AI systems</p>
+    </header>
+    <div class="ladder">
+        <div class="ladder-step">
+            <div class="ladder-number">1</div>
+            <a href="#intro-generative-ai" class="ladder-content">Grasp the foundations of generative AI technology</a>
+        </div>
+        <div class="ladder-line"></div>
+        <div class="ladder-step">
+            <div class="ladder-number">2</div>
+            <a href="#basic-coding-ai" class="ladder-content">Acquire essential coding skills for AI development</a>
+        </div>
+        <div class="ladder-line"></div>
+        <div class="ladder-step">
+            <div class="ladder-number">3</div>
+            <a href="#llm-essentials" class="ladder-content">Dive deep into large language model fundamentals</a>
+        </div>
+        <div class="ladder-line"></div>
+        <div class="ladder-step">
+            <div class="ladder-number">4</div>
+            <a href="#rag-essentials" class="ladder-content">Master retrieval-augmented generation techniques</a>
+        </div>
+        <div class="ladder-line"></div>
+        <div class="ladder-step">
+            <div class="ladder-number">5</div>
+            <a href="#intro-langchain" class="ladder-content">Learn the LangChain framework for AI applications</a>
+        </div>
+        <div class="ladder-line"></div>
+        <div class="ladder-step">
+            <div class="ladder-number">6</div>
+            <a href="#prompt-engineering" class="ladder-content">Craft effective prompts to optimize AI model performance</a>
+        </div>
+        <div class="ladder-line"></div>
+        <div class="ladder-step">
+            <div class="ladder-number">7</div>
+            <a href="#intro-ai-agents" class="ladder-content">Understand autonomous AI systems and their capabilities</a>
+        </div>
+        <div class="ladder-line"></div>
+        <div class="ladder-step">
+            <div class="ladder-number">8</div>
+            <a href="#agentic-design-patterns" class="ladder-content">Apply design patterns for building robust AI agents</a>
+        </div>
+        <div class="ladder-line"></div>
+        <div class="ladder-step">
+            <div class="ladder-number">9</div>
+            <a href="#first-agent-no-code" class="ladder-content">Create your first AI agent using no-code tools</a>
+        </div>
+        <div class="ladder-line"></div>
+        <div class="ladder-step">
+            <div class="ladder-number">10</div>
+            <a href="#advanced-agentic-rag" class="ladder-content">Design cutting-edge RAG systems for complex agent tasks</a>
+        </div>
+        <div class="ladder-line"></div>
+        <div class="ladder-step">
+            <div class="ladder-number">11</div>
+            <a href="#agentic-ai-systems" class="ladder-content">Deploy sophisticated agents using professional frameworks</a>
+        </div>
+        <div class="ladder-line"></div>
+        <div class="ladder-step">
+            <div class="ladder-number">12</div>
+            <a href="#agent-from-scratch" class="ladder-content">Master advanced agent development with custom Python implementations</a>
+        </div>
+    </div>
+    <nav id="navbar">
+        <a href="#intro-generative-ai">Introduction to Generative AI</a>
+        <a href="#basic-coding-ai">Basic Coding for AI</a>
+        <a href="#llm-essentials">LLM Essentials</a>
+        <a href="#rag-essentials">RAG System Essentials</a>
+        <a href="#intro-langchain">Introduction to Langchain</a>
+        <a href="#prompt-engineering">Prompt Engineering Essentials</a>
+        <a href="#intro-ai-agents">Introduction to AI Agents</a>
+        <a href="#agentic-design-patterns">Agentic AI Design Patterns</a>
+        <a href="#first-agent-no-code">Build your first AI Agent with No Code</a>
+        <a href="#advanced-agentic-rag">Build Advanced Agentic RAG Systems</a>
+        <a href="#agentic-ai-systems">Build Agentic AI Systems with LangChain, CrewAI, LangGraph, AutoGen</a>
+        <a href="#agent-from-scratch">Build an AI Agent from scratch in Python</a>
+    </nav>
+    <div class="container">
+        <section id="intro-generative-ai">
+            <h2>Introduction to Generative AI</h2>
+            <p>Generative AI refers to artificial intelligence systems that can create new content, such as text, images, music, or code, based on patterns learned from training data. Key concepts include:</p>
+            <ul>
+                <li><strong><a href="https://www.google.com/search?q=Neural+Networks+Deep+learning+models+that+process+and+generate+data" target="_blank">Neural Networks</a></strong>: Deep learning models that process and generate data</li>
+                <li><strong><a href="https://www.google.com/search?q=Transformers+A+type+of+neural+network+architecture+used+in+models+like+GPT" target="_blank">Transformers</a></strong>: A type of neural network architecture used in models like GPT</li>
+                <li><strong><a href="https://www.google.com/search?q=Large+Language+Models+(LLMs)+AI+models+trained+on+vast+amounts+of+text+data" target="_blank">Large Language Models (LLMs)</a></strong>: AI models trained on vast amounts of text data</li>
+                <li><strong><a href="https://www.google.com/search?q=Applications+Content+creation+chatbots+code+generation+and+more" target="_blank">Applications</a></strong>: Content creation, chatbots, code generation, and more</li>
+            </ul>
+        </section>
+
+        <section id="basic-coding-ai">
+            <h2>Basic Coding for AI</h2>
+            <p>To work with AI, you'll need foundational programming skills. Key aspects include:</p>
+            <ul>
+                <li><strong><a href="https://www.google.com/search?q=Python+The+primary+language+for+AI+development+due+to+its+simplicity+and+extensive+libraries" target="_blank">Python</a></strong>: The primary language for AI development due to its simplicity and extensive libraries</li>
+                <li><strong><a href="https://www.google.com/search?q=Libraries+TensorFlow+PyTorch+NumPy+and+scikit-learn" target="_blank">Libraries</a></strong>: TensorFlow, PyTorch, NumPy, and scikit-learn</li>
+                <li><strong><a href="https://www.google.com/search?q=Data+Manipulation+Handling+datasets+with+Pandas+and+understanding+data+preprocessing" target="_blank">Data Manipulation</a></strong>: Handling datasets with Pandas and understanding data preprocessing</li>
+                <li><strong><a href="https://www.google.com/search?q=Version+Control+Using+Git+for+managing+code+changes" target="_blank">Version Control</a></strong>: Using Git for managing code changes</li>
+            </ul>
+            <div class="code-block">
+                <code>
+# Example of basic data manipulation with Pandas<br>
+import pandas as pd<br>
+<br>
+# Load data<br>
+data = pd.read_csv('dataset.csv')<br>
+<br>
+# Preprocess data<br>
+data.dropna(inplace=True)<br>
+X = data.iloc[:, :-1]<br>
+y = data.iloc[:, -1]<br>
+                </code>
+            </div>
+        </section>
+
+        <section id="llm-essentials">
+            <h2>LLM Essentials</h2>
+            <p>Large Language Models are AI systems trained on massive amounts of text data. Essential concepts include:</p>
+            <ul>
+                <li><strong><a href="https://www.google.com/search?q=Architecture+Transformer-based+models+with+attention+mechanisms" target="_blank">Architecture</a></strong>: Transformer-based models with attention mechanisms</li>
+                <li><strong><a href="https://www.google.com/search?q=Training+Methods+Supervised+learning+unsupervised+learning+and+fine-tuning" target="_blank">Training Methods</a></strong>: Supervised learning, unsupervised learning, and fine-tuning</li>
+                <li><strong><a href="https://www.google.com/search?q=Evaluations+Metrics+like+perplexity+BLEU+score+and+human+evaluation" target="_blank">Evaluations</a></strong>: Metrics like perplexity, BLEU score, and human evaluation</li>
+                <li><strong><a href="https://www.google.com/search?q=Limitations+Hallucinations+bias+computational+requirements" target="_blank">Limitations</a></strong>: Hallucinations, bias, computational requirements</li>
+                <li><strong><a href="https://www.google.com/search?q=Popular+Models+GPT+series+BERT+T5+and+open-source+alternatives+like+LLaMA" target="_blank">Popular Models</a></strong>: GPT series, BERT, T5, and open-source alternatives like LLaMA</li>
+            </ul>
+        </section>
+
+        <section id="rag-essentials">
+            <h2>RAG System Essentials</h2>
+            <p>Retrieval-Augmented Generation (RAG) combines information retrieval with generative AI to produce more accurate and contextually relevant responses. Key components:</p>
+            <ol>
+                <li><strong><a href="https://www.google.com/search?q=Retrieval+Component+Searches+a+knowledge+base+for+relevant+information" target="_blank">Retrieval Component</a></strong>: Searches a knowledge base for relevant information</li>
+                <li><strong><a href="https://www.google.com/search?q=Generation+Component+Uses+an+LLM+to+generate+responses+based+on+retrieved+information" target="_blank">Generation Component</a></strong>: Uses an LLM to generate responses based on retrieved information</li>
+                <li><strong><a href="https://www.google.com/search?q=Integration+Combines+retrieval+results+with+the+input+prompt" target="_blank">Integration</a></strong>: Combines retrieval results with the input prompt</li>
+            </ol>
+            <div class="code-block">
+                <code>
+# Simplified RAG architecture concept<br>
+def rag_pipeline(query):<br>
+    # Retrieval<br>
+    relevant_docs = retrieve_documents(query)<br>
+    <br>
+    # Generation<br>
+    prompt = f"Context: {' '.join(relevant_docs)}\nQuery: {query}\nAnswer:"<br>
+    response = generate_response(prompt)<br>
+    return response<br>
+                </code>
+            </div>
+        </section>
+
+        <section id="intro-langchain">
+            <h2>Introduction to Langchain</h2>
+            <p>LangChain is a framework for developing applications powered by language models. It provides:</p>
+            <ul>
+                <li><strong><a href="https://www.google.com/search?q=LLM+Interfaces+Easy+integration+with+popular+AI+models" target="_blank">LLM Interfaces</a></strong>: Easy integration with popular AI models</li>
+                <li><strong><a href="https://www.google.com/search?q=Chains+Sequence+of+operations+for+complex+tasks" target="_blank">Chains</a></strong>: Sequence of operations for complex tasks</li>
+                <li><strong><a href="https://www.google.com/search?q=Agents+AI+systems+that+can+use+tools+and+make+decisions" target="_blank">Agents</a></strong>: AI systems that can use tools and make decisions</li>
+                <li><strong><a href="https://www.google.com/search?q=Memory+Conversation+history+and+state+management" target="_blank">Memory</a></strong>: Conversation history and state management</li>
+                <li><strong><a href="https://www.google.com/search?q=Data+Access+Interfaces+for+databases+APIs+and+files" target="_blank">Data Access</a></strong>: Interfaces for databases, APIs, and files</li>
+            </ul>
+            <div class="code-block">
+                <code>
+# Basic LangChain example<br>
+from langchain.llms import OpenAI<br>
+from langchain.prompts import PromptTemplate<br>
+from langchain.chains import LLMChain<br>
+<br>
+llm = OpenAI(temperature=0.7)<br>
+prompt = PromptTemplate(input_variables=["topic"], template="Explain {topic} in simple terms")<br>
+chain = LLMChain(llm=llm, prompt=prompt)<br>
+result = chain.run("machine learning")<br>
+print(result)<br>
+                </code>
+            </div>
+        </section>
+
+        <section id="prompt-engineering">
+            <h2>Prompt Engineering Essentials</h2>
+            <p>Prompt engineering is the art of crafting effective inputs for AI models to get desired outputs. Key techniques include:</p>
+            <ul>
+                <li><strong><a href="https://www.google.com/search?q=Zero-shot+Prompting+Asking+the+model+to+perform+tasks+without+examples" target="_blank">Zero-shot Prompting</a></strong>: Asking the model to perform tasks without examples</li>
+                <li><strong><a href="https://www.google.com/search?q=Few-shot+Prompting+Providing+examples+to+guide+the+model's+response" target="_blank">Few-shot Prompting</a></strong>: Providing examples to guide the model's response</li>
+                <li><strong><a href="https://www.google.com/search?q=Chain-of-Thought+Encouraging+step-by-step+reasoning" target="_blank">Chain-of-Thought</a></strong>: Encouraging step-by-step reasoning</li>
+                <li><strong><a href="https://www.google.com/search?q=Persona+Setting+Assigning+roles+to+guide+the+model's+behavior" target="_blank">Persona Setting</a></strong>: Assigning roles to guide the model's behavior</li>
+                <li><strong><a href="https://www.google.com/search?q=Iterative+Refinement+Testing+and+improving+prompts+based+on+results" target="_blank">Iterative Refinement</a></strong>: Testing and improving prompts based on results</li>
+            </ul>
+        </section>
+
+        <section id="intro-ai-agents">
+            <h2>Introduction to AI Agents</h2>
+            <p>AI Agents are autonomous systems that can perceive their environment, make decisions, and take actions to achieve goals. Characteristics include:</p>
+            <ul>
+                <li><strong><a href="https://www.google.com/search?q=Autonomy+Operate+without+human+intervention" target="_blank">Autonomy</a></strong>: Operate without human intervention</li>
+                <li><strong><a href="https://www.google.com/search?q=Goal-oriented+Designed+to+achieve+specific+objectives" target="_blank">Goal-oriented</a></strong>: Designed to achieve specific objectives</li>
+                <li><strong><a href="https://www.google.com/search?q=Adaptability+Learn+and+adjust+to+changing+conditions" target="_blank">Adaptability</a></strong>: Learn and adjust to changing conditions</li>
+                <li><strong><a href="https://www.google.com/search?q=Multi-modal+Can+process+and+generate+various+types+of+data" target="_blank">Multi-modal</a></strong>: Can process and generate various types of data</li>
+            </ul>
+        </section>
+
+        <section id="agentic-design-patterns">
+            <h2>Agentic AI Design Patterns</h2>
+            <p>Common patterns for designing AI agents include:</p>
+            <ul>
+                <li><strong><a href="https://www.google.com/search?q=ReAct+Pattern+Reason+act+observe+cycle" target="_blank">ReAct Pattern</a></strong>: Reason, act, observe cycle</li>
+                <li><strong><a href="https://www.google.com/search?q=Plan-Do-Check-Act+Continuous+improvement+loop" target="_blank">Plan-Do-Check-Act</a></strong>: Continuous improvement loop</li>
+                <li><strong><a href="https://www.google.com/search?q=Tool+Use+Pattern+Integrating+external+tools+and+APIs" target="_blank">Tool Use Pattern</a></strong>: Integrating external tools and APIs</li>
+                <li><strong><a href="https://www.google.com/search?q=Multi-agent+Systems+Collaboration+between+multiple+agents" target="_blank">Multi-agent Systems</a></strong>: Collaboration between multiple agents</li>
+                <li><strong><a href="https://www.google.com/search?q=Memory+Architectures+Managing+conversation+history+and+knowledge" target="_blank">Memory Architectures</a></strong>: Managing conversation history and knowledge</li>
+            </ul>
+        </section>
+
+        <section id="first-agent-no-code">
+            <h2>Build your first AI Agent with No Code</h2>
+            <p>Create a simple AI agent using no-code platforms like:</p>
+            <ul>
+                <li><strong><a href="https://www.google.com/search?q=ChatGPT+Plus+with+Plugins+Use+custom+GPTs+for+specific+tasks" target="_blank">ChatGPT Plus with Plugins</a></strong>: Use custom GPTs for specific tasks</li>
+                <li><strong><a href="https://www.google.com/search?q=Zapier+AI+Actions+Automate+workflows+with+AI" target="_blank">Zapier AI Actions</a></strong>: Automate workflows with AI</li>
+                <li><strong><a href="https://www.google.com/search?q=Voiceflow+or+Bubble+Visual+programming+for+AI+workflows" target="_blank">Voiceflow or Bubble</a></strong>: Visual programming for AI workflows</li>
+            </ul>
+            <p>Steps for building your first agent:</p>
+            <ol>
+                <li>Define the agent's purpose and capabilities</li>
+                <li>Set up the no-code platform account</li>
+                <li>Configure the agent's behavior and responses</li>
+                <li>Test and refine the agent</li>
+                <li>Deploy and integrate into your workflow</li>
+            </ol>
+        </section>
+
+        <section id="advanced-agentic-rag">
+            <h2>Build Advanced Agentic RAG Systems</h2>
+            <p>Advanced RAG systems for agents include:</p>
+            <ul>
+                <li><strong><a href="https://www.google.com/search?q=Query+Decomposition+Breaking+complex+queries+into+simpler+parts" target="_blank">Query Decomposition</a></strong>: Breaking complex queries into simpler parts</li>
+                <li><strong><a href="https://www.google.com/search?q=Multi-step+Retrieval+Hierarchical+or+iterative+information+gathering" target="_blank">Multi-step Retrieval</a></strong>: Hierarchical or iterative information gathering</li>
+                <li><strong><a href="https://www.google.com/search?q=Agent-controlled+Reasoning+Dynamic+decision-making+during+retrieval" target="_blank">Agent-controlled Reasoning</a></strong>: Dynamic decision-making during retrieval</li>
+                <li><strong><a href="https://www.google.com/search?q=Knowledge+Graph+Integration+Structured+data+for+enriched+reasoning" target="_blank">Knowledge Graph Integration</a></strong>: Structured data for enriched reasoning</li>
+            </ul>
+        </section>
+
+        <section id="agentic-ai-systems">
+            <h2>Build Agentic AI Systems with LangChain, CrewAI, LangGraph, AutoGen</h2>
+            <p>Leverage powerful frameworks to build sophisticated AI agents:</p>
+            <ul>
+                <li><strong><a href="https://www.google.com/search?q=LangChain+Build+chains+and+agents+with+modular+components" target="_blank">LangChain</a></strong>: Build chains and agents with modular components</li>
+                <li><strong><a href="https://www.google.com/search?q=CrewAI+Multi-agent+collaboration+for+complex+tasks" target="_blank">CrewAI</a></strong>: Multi-agent collaboration for complex tasks</li>
+                <li><strong><a href="https://www.google.com/search?q=LangGraph+Graph-based+workflows+for+agent+interactions" target="_blank">LangGraph</a></strong>: Graph-based workflows for agent interactions</li>
+                <li><strong><a href="https://www.google.com/search?q=AutoGen+Automated+agent+generation+and+management" target="_blank">AutoGen</a></strong>: Automated agent generation and management</li>
+            </ul>
+            <div class="code-block">
+                <code>
+# LangChain Agent Example<br>
+from langchain.agents import load_tools, initialize_agent<br>
+from langchain.llms import OpenAI<br>
+<br>
+llm = OpenAI(temperature=0.5)<br>
+tools = load_tools(["serpapi", "llm-math"], llm=llm)<br>
+agent = initialize_agent(tools, llm, agent="zero-shot-react-description")<br>
+result = agent.run("What is 25% of 300?")<br>
+print(result)<br>
+                </code>
+            </div>
+        </section>
+
+        <section id="agent-from-scratch">
+            <h2>Build an AI Agent from scratch in Python</h2>
+            <p>Create a custom AI agent step by step:</p>
+            <ol>
+                <li><strong><a href="https://www.google.com/search?q=Set+up+the+project+Create+a+Python+environment+with+necessary+libraries" target="_blank">Set up the project</a></strong>: Create a Python environment with necessary libraries</li>
+                <li><strong><a href="https://www.google.com/search?q=Define+the+agent's+architecture+Input+processing+reasoning+and+output+generation" target="_blank">Define the agent's architecture</a></strong>: Input processing, reasoning, and output generation</li>
+                <li><strong><a href="https://www.google.com/search?q=Implement+core+components+Memory+reasoning+engine+and+action+selection" target="_blank">Implement core components</a></strong>: Memory, reasoning engine, and action selection</li>
+                <li><strong><a href="https://www.google.com/search?q=Add+external+integrations+APIs+databases+and+tools" target="_blank">Add external integrations</a></strong>: APIs, databases, and tools</li>
+                <li><strong><a href="https://www.google.com/search?q=Implement+learning+mechanisms+Feedback+loops+and+adaptation" target="_blank">Implement learning mechanisms</a></strong>: Feedback loops and adaptation</li>
+                <li><strong><a href="https://www.google.com/search?q=Test+and+iterate+Debug+optimize+and+improve+the+agent" target="_blank">Test and iterate</a></strong>: Debug, optimize, and improve the agent</li>
+            </ol>
+            <div class="code-block">
+                <code>
+# Basic Agent Skeleton<br>
+class SimpleAgent:<br>
+    def __init__(self):<br>
+        self.memory = []<br>
+        <br>
+    def perceive(self, input_data):<br>
+        # Process input<br>
+        return input_data<br>
+        <br>
+    def reason(self, percept):<br>
+        # Simple reasoning logic<br>
+        if "hello" in percept.lower():<br>
+            return "greeting"<br>
+        return "unknown"<br>
+        <br>
+    def act(self, reasoning_result):<br>
+        # Generate response<br>
+        if reasoning_result == "greeting":<br>
+            return "Hello! How can I help you today?"<br>
+        return "I'm not sure how to help with that."<br>
+<br>
+agent = SimpleAgent()<br>
+response = agent.act(agent.reason(agent.perceive("Hello")))<br>
+print(response)<br>
+                </code>
+            </div>
+        </section>
+    </div>
+    <footer>
+        <p>&copy; 2025 AI Agents Roadmap. Explore the future of AI agent development.</p>
+    </footer>
+</body>
+</html>
